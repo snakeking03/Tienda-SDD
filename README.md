@@ -114,12 +114,3 @@ Esta definición debe esclarecerse en el "ESTRATEGIA.md" al igual que los markdo
 6. Ejecutar el markdown principal (en mí caso "AGENTS.md")
 
 7. REVISAR Y CORREGIR CÓDIGO
-# Tienda-Metodolog-a-SDD
-# Tienda-Metodolog-a-SDD
-# Tienda-Metodolog-a-SDD
-# Tienda-Metodolog-a-SDD
-# Tienda-Metodolog-a-SDD
-# Tienda-Metodolog-a-SDD
-# Tienda-Metodolog-a-SDD
-# Tienda-Metodolog-a-SDD
-# Tienda-Metodolog-a-SDD
