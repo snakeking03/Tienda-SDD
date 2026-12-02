@@ -1,0 +1,7 @@
+# Versiones fijadas el 2026-11-03. torch y torchvision deben instalarse con la
+# variante de CUDA de la tarjeta gráfica, desde el índice oficial de PyTorch.
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.4
+rasterio==1.5.2
+shapely==2.2.0

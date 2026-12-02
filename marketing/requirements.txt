@@ -1,0 +1,5 @@
+# Versiones fijadas el 2026-11-03.
+langchain-core==1.7.4
+langchain-ollama==1.1.0
+pydantic==2.14.2
+httpx==0.28.1
