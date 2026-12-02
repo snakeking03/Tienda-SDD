@@ -1,0 +1,14 @@
+# Buscador local para el agente de competidores. Solo escucha en 127.0.0.1.
+use_default_settings: true
+
+server:
+  limiter: false
+  image_proxy: false
+  public_instance: false
+
+search:
+  safe_search: 1
+  default_lang: "es"
+  formats:
+    - html
+    - json

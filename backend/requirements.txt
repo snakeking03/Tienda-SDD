@@ -1,0 +1,9 @@
+# Versiones fijadas el 2026-11-03. Antes de producción, generar huellas con:
+#   pip-compile --generate-hashes requirements.txt
+Django==6.1.2
+djangorestframework==3.18.3
+argon2-cffi==25.1.0
+mysqlclient==2.3.0
+pymongo==4.19.0
+httpx==0.28.1
+gunicorn==26.2.0
